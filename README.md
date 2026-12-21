@@ -1,5 +1,8 @@
 # pennycaptcha MCP server
 
+[![npm](https://img.shields.io/npm/v/pennycaptcha-mcp)](https://www.npmjs.com/package/pennycaptcha-mcp)
+[![x402apis](https://x402apis.com/badge/provider/api.pennycaptcha.com.svg)](https://x402apis.com/providers/api.pennycaptcha.com)
+
 Captcha tokens for AI agents: Cloudflare Turnstile and Google reCAPTCHA (v2, v3 and both
 Enterprise versions), from [pennycaptcha](https://pennycaptcha.com). Each solve costs about half a
 cent in USDC on Base, paid per call with [x402](https://www.x402.org). There is no account, no API
