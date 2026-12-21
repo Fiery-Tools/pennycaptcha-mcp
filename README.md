@@ -2,6 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/pennycaptcha-mcp)](https://www.npmjs.com/package/pennycaptcha-mcp)
 [![x402apis](https://x402apis.com/badge/provider/api.pennycaptcha.com.svg)](https://x402apis.com/providers/api.pennycaptcha.com)
+[![mcptry](https://mcptry.com/badge/com.pennycaptcha/captcha-solver)](https://mcptry.com/servers/com.pennycaptcha/captcha-solver)
 
 Captcha tokens for AI agents: Cloudflare Turnstile and Google reCAPTCHA (v2, v3 and both
 Enterprise versions), from [pennycaptcha](https://pennycaptcha.com). Each solve costs about half a
