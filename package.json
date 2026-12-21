@@ -1,0 +1,48 @@
+{
+  "name": "pennycaptcha-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that solves Cloudflare Turnstile and reCAPTCHA for AI agents, paid per solve in USDC on Base with x402 from your own wallet. No account, no API key.",
+  "mcpName": "com.pennycaptcha/captcha-solver",
+  "type": "module",
+  "bin": {
+    "pennycaptcha-mcp": "index.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "captcha",
+    "turnstile",
+    "recaptcha",
+    "x402",
+    "ai-agents",
+    "usdc",
+    "base"
+  ],
+  "homepage": "https://pennycaptcha.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fiery-Tools/pennycaptcha-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Fiery-Tools/pennycaptcha-mcp/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@x402/core": "^2.31.0",
+    "@x402/evm": "^2.31.0",
+    "@x402/mcp": "^2.34.0",
+    "viem": "^2.58.0"
+  }
+}
